@@ -1,0 +1,6 @@
+{
+  "name": "인하공전 마켓",
+  "description": "인하공업전문대학 학우 전용 안심 캠퍼스 마켓 - 웹메일·학생증 인증, 공강 시간 타임특가, 캠퍼스 안심 직거래 구역 및 실시간 채팅",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
